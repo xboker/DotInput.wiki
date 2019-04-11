@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/wiki/[xboker]/[DotInput]/[密文输入.gif])
